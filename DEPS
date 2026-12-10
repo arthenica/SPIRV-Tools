@@ -71,7 +71,7 @@ vars = {
 
   # Commits for SPIRV-Tools dependencies
 
-  'abseil_revision': '7a776b01713f53c96e0100da205e4b1d33a987a2',
+  'abseil_revision': 'c12c99034002e6041dd282dc83049f75eba72209',
   'effcee_revision': '1ceeb9a96e248dd1cc457c88a5f4de5e03519ff8',
   'googletest_revision': 'c502cb4da473fc2596097cd49317690171900688',
   # Use a recent protobuf, which can depend on abseil
